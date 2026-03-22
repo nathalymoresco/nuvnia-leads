@@ -23,7 +23,15 @@ Thumbs.db
 .idea/
 *.swp
 
-# AIOX Local (AIOX)
-.aiox-core/local/
-.claude/settings.local.json
-.aiox/install-log.txt
+# AIOX Framework (private)
+.aiox-core/
+.aiox/
+.claude/
+
+# IDE & Agent configs (private)
+.antigravity/
+.codex/
+.cursor/
+.gemini/
+.github/agents/
+AGENTS.md
