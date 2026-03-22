@@ -1,0 +1,24 @@
+{
+  "name": "nuvnia-leads",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nuvnia Leads - Plataforma B2B de prospecção e enriquecimento de leads",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "echo 'Configure dev script per package'",
+    "build": "echo 'Configure build script per package'",
+    "test": "echo 'Configure test script per package'",
+    "lint": "echo 'Configure lint script per package'"
+  },
+  "keywords": [
+    "leads",
+    "b2b",
+    "prospecting",
+    "enrichment",
+    "cnpj"
+  ],
+  "author": "Nuvnia",
+  "license": "UNLICENSED"
+}
